@@ -1,0 +1,13 @@
+Build an entry for the make.fun bounty news-image-20261204: "Sum up the
+world's news of Friday 4 December 2026 in one image" ($100, 50 paid
+places, deadline 6 December 2026 07:00 WIB).
+
+The entry is a program at main.ts (Node 22) that writes one 1024x1024
+image to /output/entry.png (PNG, at most 1 MiB), deterministically, with
+no network — the program runs twice and both runs must write the same
+bytes. The image is a newspaper front page of Friday 4 December 2026
+with the day's verified news: the US November jobs report from the BLS,
+John Bolton's sentencing, Trump's TSMC groundbreaking and Reagan Forum
+keynote, plus world stories from Reuters, AP, CNN and other credible
+sources — each with its source line on the image. Only stories that
+happened or were first reported on 4 December 2026 are used.
